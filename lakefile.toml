@@ -28,7 +28,6 @@ weakLeanArgs = ["--trust=0"]
 
 [[lean_lib]]
 name = "LocalShared"
-roots = ["Proofs.Shared.SH_G2_GaussianAveraging"]
 weakLeanArgs = ["--trust=0"]
 
 [[lean_lib]]
