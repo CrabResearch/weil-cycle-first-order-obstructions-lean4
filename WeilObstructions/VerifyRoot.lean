@@ -1,0 +1,8 @@
+import Proofs.Shared.SH_G2_GaussianAveraging
+import Proofs.WeilObstructions.WO_A1_ExactSequence
+import Proofs.WeilObstructions.WO_A2_GramSchmidtScaling
+import Proofs.WeilObstructions.WO_A3_ShearExample
+import Proofs.WeilObstructions.WO_A4_RadicalSyzygy
+import Proofs.WeilObstructions.WO_ASM_PaperFAssembly
+import Proofs.WeilObstructions.WO_G1_DolbeaultBalance
+import Proofs.WeilObstructions.WO_G2_ObstructionAndCurves

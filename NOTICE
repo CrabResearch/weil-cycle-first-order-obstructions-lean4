@@ -1,0 +1,18 @@
+NOTICE
+
+This repository incorporates verbatim or minimally adapted Apache-2.0 licensed Lean 4 modules from:
+
+1. openai/math
+   Repository: https://github.com/openai/math
+   Commit: 0364b3e06d1c3b91010358658966a9ae79491f15
+   License: Apache License 2.0 (see LICENSE-APACHE-2.0)
+   Manifest: upstream-oai-extcoh-manifest.json, upstream-oai-phase2-manifest.json (and subsequent staged manifests)
+
+2. benzsevern/g34-lean
+   Repository: https://github.com/benzsevern/g34-lean
+   Commit: 57fd3cbcd409e8d5a825972cdcf21f0c55c19540
+   License: Apache License 2.0 (see LICENSE-APACHE-2.0)
+   Manifest: upstream-g34-manifest.json
+   Note: Backported minimally from Lean v4.36.0 to Lean v4.34.1 (Mathlib d13f23b723).
+
+All original project files in Specs/, Challenge/, Proofs/, HodgeShared/, WeilRanks/, CMDegrees/, FermatFields/, and tools/ are licensed under the MIT License (see LICENSE).

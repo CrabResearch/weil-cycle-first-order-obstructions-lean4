@@ -1,0 +1,7 @@
+import Proofs.WeilObstructions.WO_ASM_PaperFAssembly
+
+#print axioms Proofs.WeilObstructions.WO_ASM.paperF_exact_seq_and_scaling
+#print axioms Proofs.WeilObstructions.WO_ASM.paperF_shear_and_radical_syzygy
+#print axioms Proofs.WeilObstructions.WO_ASM.paperF_theorem_4_1_balance
+#print axioms Proofs.WeilObstructions.WO_ASM.paperF_theorem_6_1_and_weil_example
+#print axioms Proofs.WeilObstructions.WO_ASM.paperF_main
