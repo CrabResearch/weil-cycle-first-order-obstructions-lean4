@@ -1,6 +1,6 @@
 name = "weil_cycle_first_order_obstructions"
 version = "0.1.0"
-defaultTargets = ["WeilObstructions", "ProofsSharedLocal", "ProofsWeilObstructions"]
+defaultTargets = ["WeilObstructions", "LocalShared", "ProofsWeilObstructions"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -27,7 +27,7 @@ name = "WeilObstructions"
 weakLeanArgs = ["--trust=0"]
 
 [[lean_lib]]
-name = "ProofsSharedLocal"
+name = "LocalShared"
 roots = ["Proofs.Shared.SH_G2_GaussianAveraging"]
 weakLeanArgs = ["--trust=0"]
 

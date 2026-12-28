@@ -1,4 +1,4 @@
-import Proofs.Shared.SH_G2_GaussianAveraging
+import LocalShared.SH_G2_GaussianAveraging
 
 /-!
 # Paper F, Proposition 5.1

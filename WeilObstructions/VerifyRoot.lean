@@ -1,4 +1,4 @@
-import Proofs.Shared.SH_G2_GaussianAveraging
+import LocalShared.SH_G2_GaussianAveraging
 import Proofs.WeilObstructions.WO_A1_ExactSequence
 import Proofs.WeilObstructions.WO_A2_GramSchmidtScaling
 import Proofs.WeilObstructions.WO_A3_ShearExample
